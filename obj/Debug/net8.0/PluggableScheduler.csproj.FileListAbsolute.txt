@@ -1,0 +1,14 @@
+/Users/isabelkamphaus/Documents/PluggableScheduler/bin/Debug/net8.0/PluggableScheduler
+/Users/isabelkamphaus/Documents/PluggableScheduler/bin/Debug/net8.0/PluggableScheduler.deps.json
+/Users/isabelkamphaus/Documents/PluggableScheduler/bin/Debug/net8.0/PluggableScheduler.runtimeconfig.json
+/Users/isabelkamphaus/Documents/PluggableScheduler/bin/Debug/net8.0/PluggableScheduler.dll
+/Users/isabelkamphaus/Documents/PluggableScheduler/bin/Debug/net8.0/PluggableScheduler.pdb
+/Users/isabelkamphaus/Documents/PluggableScheduler/obj/Debug/net8.0/PluggableScheduler.GeneratedMSBuildEditorConfig.editorconfig
+/Users/isabelkamphaus/Documents/PluggableScheduler/obj/Debug/net8.0/PluggableScheduler.AssemblyInfoInputs.cache
+/Users/isabelkamphaus/Documents/PluggableScheduler/obj/Debug/net8.0/PluggableScheduler.AssemblyInfo.cs
+/Users/isabelkamphaus/Documents/PluggableScheduler/obj/Debug/net8.0/PluggableScheduler.csproj.CoreCompileInputs.cache
+/Users/isabelkamphaus/Documents/PluggableScheduler/obj/Debug/net8.0/PluggableScheduler.dll
+/Users/isabelkamphaus/Documents/PluggableScheduler/obj/Debug/net8.0/refint/PluggableScheduler.dll
+/Users/isabelkamphaus/Documents/PluggableScheduler/obj/Debug/net8.0/PluggableScheduler.pdb
+/Users/isabelkamphaus/Documents/PluggableScheduler/obj/Debug/net8.0/PluggableScheduler.genruntimeconfig.cache
+/Users/isabelkamphaus/Documents/PluggableScheduler/obj/Debug/net8.0/ref/PluggableScheduler.dll

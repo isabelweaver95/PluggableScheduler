@@ -1,0 +1,58 @@
+[
+  {
+    "Type": "RecurringTask",
+    "Id": "ad184102-4206-4931-9a5f-51a7a4778be2",
+    "Title": "Weekly long run",
+    "Priority": 2,
+    "Due": "2025-08-28T09:00:00-07:00",
+    "EstimateMinutes": 90,
+    "Tags": [
+      "fitness"
+    ],
+    "Completed": false,
+    "Rule": {
+      "Frequency": "weekly",
+      "Interval": 1
+    }
+  },
+  {
+    "Type": "RecurringTask",
+    "Id": "7e4cb937-7bb8-453c-a4e8-9e532cf96926",
+    "Title": "Team standup",
+    "Priority": 1,
+    "Due": "2025-08-27T09:00:00-07:00",
+    "EstimateMinutes": 15,
+    "Tags": [
+      "work"
+    ],
+    "Completed": false,
+    "Rule": {
+      "Frequency": "daily",
+      "Interval": 1
+    }
+  },
+  {
+    "Type": "TaskItem",
+    "Id": "10692fcd-1058-4f9b-b0a3-f80c46d5f7f4",
+    "Title": "Finish resume bullet points",
+    "Priority": 2,
+    "Due": "2025-08-27T14:00:00-07:00",
+    "EstimateMinutes": 50,
+    "Tags": [
+      "career"
+    ],
+    "Completed": false
+  },
+  {
+    "Type": "TaskItem",
+    "Id": "d9b1e6f1-81ce-4893-aa63-676beb326dbb",
+    "Title": "Grocery run",
+    "Priority": 4,
+    "Due": null,
+    "EstimateMinutes": 25,
+    "Tags": [
+      "errand"
+    ],
+    "Completed": false
+  }
+]
